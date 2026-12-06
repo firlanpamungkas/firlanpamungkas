@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Firlan Pamungkas — AI Builder and Digital Product Creator</title>
+  <desc id="desc">A dark navy and teal abstract technology banner with the name Firlan Pamungkas and professional focus.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071827"/>
+      <stop offset="0.58" stop-color="#0B3550"/>
+      <stop offset="1" stop-color="#062B35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2EC4B6"/>
+      <stop offset="1" stop-color="#72E0D2"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#B9E8E7" stroke-opacity=".09" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.5" fill="#72E0D2" fill-opacity=".35"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <circle cx="1030" cy="90" r="190" fill="#2EC4B6" fill-opacity=".08"/>
+  <circle cx="1030" cy="90" r="132" fill="none" stroke="#72E0D2" stroke-opacity=".22" stroke-width="1.5"/>
+  <circle cx="1030" cy="90" r="88" fill="none" stroke="#72E0D2" stroke-opacity=".3" stroke-width="1.5"/>
+  <path d="M820 270L970 120L1080 230L1180 130" fill="none" stroke="url(#accent)" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M860 300L1000 160L1100 260L1190 170" fill="none" stroke="#72E0D2" stroke-opacity=".22" stroke-width="1.5"/>
+  <rect x="72" y="72" width="5" height="212" rx="2.5" fill="url(#accent)"/>
+  <text x="104" y="145" fill="#F4FBFF" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="1">FIRLAN PAMUNGKAS</text>
+  <text x="106" y="193" fill="#72E0D2" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="2.4">AI BUILDER  /  SOFTWARE DEVELOPER</text>
+  <text x="106" y="229" fill="#C7DCE7" font-family="Inter, Arial, sans-serif" font-size="19" letter-spacing=".4">Digital products, useful software, and intelligent automation.</text>
+  <text x="106" y="294" fill="#9FB8C7" font-family="Inter, Arial, sans-serif" font-size="13" letter-spacing="3">BUILD  ·  EXPERIMENT  ·  IMPROVE</text>
+  <g fill="#72E0D2">
+    <circle cx="1090" cy="90" r="5"/><circle cx="1030" cy="30" r="3"/><circle cx="1150" cy="150" r="4"/>
+  </g>
+</svg>
