@@ -35,8 +35,6 @@ I believe in learning by building, testing ideas, and improving through iteratio
 | **Remotion Engine** | Automated video production workflows | Private |
 | **Quote Carousel Engine** | Automated quote and carousel content generation | Private |
 | **Promkes Information Navigator** | Health information management application | Private |
-| **Readora** | Digital reading product in development | Private |
-| **CinemindAI** | AI-powered cinema-related product in development | Private |
 
 *The projects above are currently maintained in private repositories, so their source code is not publicly accessible.*
 
