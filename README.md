@@ -26,54 +26,61 @@ Current areas of work:
 
 ## Featured Projects
 
-The projects below represent selected work in progress. Their source repositories are currently private; the descriptions reflect documented implementation status, not a claim that every planned feature is complete.
+Selected work in progress. Project source repositories are private; visuals below are original portfolio illustrations, not screenshots of shipped product interfaces.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>VoiceMatic</h3>
-      <p><strong>AI audio · Creator tools</strong></p>
-      <p>A voice-production workspace concept for YouTubers and content creators, with dashboard, script editor, voice settings, and audio-library interfaces.</p>
-      <p><sub>React · TypeScript · Vite</sub></p>
-      <p><img src="https://img.shields.io/badge/Status-UI%20Prototype-64748b?style=flat-square" alt="UI prototype" /> <img src="https://img.shields.io/badge/Source-Private-64748b?style=flat-square" alt="Private source" /></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Firlan Anti-Slop</h3>
-      <p><strong>AI quality framework · Agent skills</strong></p>
-      <p>An Indonesian-first framework and skill set for evaluating and improving writing, copy, interfaces, accessibility, responsive layouts, code, and visual-reference implementation.</p>
-      <p><sub>Agent Skills · Python · JSON fixtures</sub></p>
-      <p><img src="https://img.shields.io/badge/Status-Active%20Development-0f766e?style=flat-square" alt="Active development" /> <img src="https://img.shields.io/badge/Source-Private-64748b?style=flat-square" alt="Private source" /></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Remotion Engine</h3>
-      <p><strong>Video automation · Content production</strong></p>
-      <p>A reusable short-video production workflow using structured video specifications, automated rendering, voice-over modes, and sentence-level subtitles.</p>
-      <p><sub>Remotion · React · TypeScript · FFmpeg · Gemini TTS · GitHub Actions</sub></p>
-      <p><img src="https://img.shields.io/badge/Status-Automated%20Rendering-0f766e?style=flat-square" alt="Automated rendering" /> <img src="https://img.shields.io/badge/Source-Private-64748b?style=flat-square" alt="Private source" /></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Quote Carousel Engine</h3>
-      <p><strong>Editorial automation · Social content</strong></p>
-      <p>An automated pipeline for producing six-slide quote and educational carousels, exporting 1080 × 1350 PNG slides and a ZIP archive.</p>
-      <p><sub>Node.js · Playwright · Sharp · GitHub Actions</sub></p>
-      <p><img src="https://img.shields.io/badge/Status-Six--Slide%20Pipeline-0f766e?style=flat-square" alt="Six-slide pipeline" /> <img src="https://img.shields.io/badge/Source-Private-64748b?style=flat-square" alt="Private source" /></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>Promkes Information Navigator</h3>
-      <p><strong>Public-health information · Progressive Web App</strong></p>
-      <p>A mobile-first application for publishing reviewed, source-linked health-promotion materials and managing an editorial workflow with role-based access.</p>
-      <p><sub>React · TypeScript · Vite · Tailwind CSS · Supabase</sub></p>
-      <p><img src="https://img.shields.io/badge/Status-Active%20Development-0f766e?style=flat-square" alt="Active development" /> <img src="https://img.shields.io/badge/Source-Private-64748b?style=flat-square" alt="Private source" /></p>
-      <p><sub>Role-based editing and archived-material restoration are under review in PR #14; they are not yet part of the main branch.</sub></p>
-    </td>
-  </tr>
-</table>
+### VoiceMatic
 
-<sub>For scope, documented capabilities, limitations, and project status, see the <a href="docs/project-portfolio.md">selected project portfolio</a>.</sub>
+<img src="assets/projects/voicematic.svg" alt="VoiceMatic — AI Voice Studio" width="100%" />
+
+**AI audio · Creator tools**
+
+A voice-production workspace concept for YouTubers and content creators, with dashboard, script editor, voice settings, and audio-library interfaces.
+
+<sub>React · TypeScript · Vite · UI prototype · Source: Private</sub>
+
+### Firlan Anti-Slop
+
+<img src="assets/projects/anti-slop.svg" alt="Firlan Anti-Slop — AI Quality Framework" width="100%" />
+
+**AI quality framework · Agent skills**
+
+An Indonesian-first framework and skill set for evaluating and improving writing, copy, interfaces, accessibility, responsive layouts, code, and visual-reference implementation.
+
+<sub>Agent Skills · Python · JSON fixtures · Active development · Source: Private</sub>
+
+### Remotion Engine
+
+<img src="assets/projects/remotion-engine.svg" alt="Remotion Engine — Automated Video Production" width="100%" />
+
+**Video automation · Content production**
+
+A reusable short-video production workflow using structured video specifications, automated rendering, voice-over modes, and sentence-level subtitles.
+
+<sub>Remotion · React · TypeScript · FFmpeg · Gemini TTS · GitHub Actions · Source: Private</sub>
+
+### Quote Carousel Engine
+
+<img src="assets/projects/quote-carousel-engine.svg" alt="Quote Carousel Engine — Editorial Content Automation" width="100%" />
+
+**Editorial automation · Social content**
+
+An automated pipeline for producing six-slide quote and educational carousels, exporting 1080 × 1350 PNG slides and a ZIP archive.
+
+<sub>Node.js · Playwright · Sharp · GitHub Actions · Source: Private</sub>
+
+### Promkes Information Navigator
+
+<img src="assets/projects/promkes-navigator.svg" alt="Promkes Information Navigator — Public Health Information PWA" width="100%" />
+
+**Public-health information · Progressive Web App**
+
+A mobile-first application for publishing reviewed, source-linked health-promotion materials and managing an editorial workflow with role-based access.
+
+<sub>React · TypeScript · Vite · Tailwind CSS · Supabase · Active development · Source: Private</sub>
+
+<sub>Role-based editing and archived-material restoration are under review in PR #14; they are not yet part of the main branch.</sub>
+
+For scope, documented capabilities, limitations, and project status, see the [selected project portfolio](docs/project-portfolio.md).
 
 ## Technology
 
@@ -95,18 +102,17 @@ The projects below represent selected work in progress. Their source repositorie
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## GitHub Activity
+## GitHub Activity & Analytics
+
+The profile metrics are generated from GitHub data and refreshed automatically by GitHub Actions.
 
 <div align="center">
 
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=firlanpamungkas&bg_color=0d1117&color=72e0d2&line=2ec4b6&point=f4fbff&area=true&hide_border=true)](https://github.com/firlanpamungkas)
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=firlanpamungkas&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=firlanpamungkas&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages in public repositories" />
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=firlanpamungkas&theme=tokyonight&hide_border=true)](https://github.com/firlanpamungkas)
+<img src="assets/github-metrics.svg" alt="GitHub contribution calendar, profile statistics, and most-used languages" width="100%" />
 
 </div>
+
+The metrics workflow uses a least-privilege personal access token stored as the `METRICS_TOKEN` repository secret. Until that secret is configured and the workflow runs successfully, the image above displays a setup notice rather than fabricated statistics.
 
 ---
 
