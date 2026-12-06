@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
+<title id="title">GitHub metrics setup pending</title>
+<desc id="desc">Live GitHub profile metrics will appear after the metrics workflow is configured with its required token.</desc>
+<rect width="1100" height="300" rx="18" fill="#0d1117"/>
+<rect x="36" y="36" width="5" height="228" rx="2" fill="#2ec4b6"/>
+<text x="72" y="112" fill="#f4fbff" font-family="Arial,sans-serif" font-size="34" font-weight="700">GitHub Metrics</text>
+<text x="72" y="164" fill="#72e0d2" font-family="Arial,sans-serif" font-size="22">Automated profile analytics are being configured.</text>
+<text x="72" y="210" fill="#9fb8c7" font-family="Arial,sans-serif" font-size="17">Add the METRICS_TOKEN repository secret and run the Metrics workflow.</text>
+</svg>
