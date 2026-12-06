@@ -1,6 +1,6 @@
 <div align="center">
 
-# FIRLAN PAMUNGKAS
+<img src="https://raw.githubusercontent.com/firlanpamungkas/firlanpamungkas/main/assets/profile-banner.svg" alt="Firlan Pamungkas — AI Builder and Software Developer" width="100%" />
 
 ### AI Builder · Software Developer · Digital Product Creator
 
@@ -26,17 +26,19 @@ My work focuses on:
 
 I believe in learning by building, testing ideas, and improving through iteration.
 
-## Selected Projects
+## Selected Builds
 
-| Project | Focus |
-|---|---|
-| [VoiceMatic](https://github.com/firlanpamungkas/voicematic) | AI-powered text-to-speech and voice studio |
-| [Anti-Slop](https://github.com/firlanpamungkas/anti-slop) | Framework for evaluating AI-generated content quality |
-| [Remotion Engine](https://github.com/firlanpamungkas/remotion-engine) | Automated video production workflows |
-| [Quote Carousel Engine](https://github.com/firlanpamungkas/quote-carousel-engine) | Automated quote and carousel content generation |
-| Promkes Information Navigator | Health information management application |
+| Project | What it does | Repository |
+|---|---|---|
+| **VoiceMatic** | AI-powered text-to-speech and voice studio | Private |
+| **Anti-Slop** | Framework for evaluating AI-generated content quality | Private |
+| **Remotion Engine** | Automated video production workflows | Private |
+| **Quote Carousel Engine** | Automated quote and carousel content generation | Private |
+| **Promkes Information Navigator** | Health information management application | Private |
+| **Readora** | Digital reading product in development | Private |
+| **CinemindAI** | AI-powered cinema-related product in development | Private |
 
-*Some projects may be private or unavailable publicly.*
+*The projects above are currently maintained in private repositories, so their source code is not publicly accessible.*
 
 ## Tech Stack
 
@@ -55,6 +57,14 @@ I believe in learning by building, testing ideas, and improving through iteratio
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+## Contribution Activity
+
+<div align="center">
+
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=firlanpamungkas&bg_color=0d1117&color=72e0d2&line=2ec4b6&point=f4fbff&area=true&hide_border=true)](https://github.com/firlanpamungkas)
+
+</div>
 
 ## GitHub Statistics
 
