@@ -38,6 +38,8 @@ I believe in learning by building, testing ideas, and improving through iteratio
 
 *The projects above are currently maintained in private repositories, so their source code is not publicly accessible.*
 
+See the [selected project portfolio](docs/project-portfolio.md) for a summary of each project's scope, technology, current status, and known limitations.
+
 ## Tech Stack
 
 **Languages & Frameworks**
