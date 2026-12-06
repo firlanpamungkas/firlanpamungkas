@@ -79,20 +79,24 @@ The documented output is six separate PNG files at 1080 × 1350, accompanied by 
 
 **Category:** Public-health information / PWA  
 **Repository:** Private  
-**Status:** Application under active development
+**Status:** Active development; PR #14 is open and not yet merged
 
-A mobile-first Progressive Web App for presenting concise, reviewed, source-linked health-promotion information and supporting staff workflows.
+A mobile-first Progressive Web App for publishing reviewed, source-linked health-promotion materials and managing the editorial workflow.
 
-Repository documentation confirms:
-- Public information landing page.
-- Staff authentication through Supabase Auth.
-- Protected administration area.
-- PostgreSQL data storage with Row Level Security.
-- PWA support and GitHub Actions build verification.
+The current implementation includes:
+- Public catalog with search, category and target-group filters, material detail pages, supporting media, and linked references.
+- Staff login, invitation/password setup, recovery flow, and protected admin workspace.
+- Admin modules for health materials, categories, target groups, references, staff, profile, and activity logs.
+- Four roles: Super Admin, Admin Promkes, Penanggung Jawab Program, and Editor/Petugas.
+- Supabase Auth, PostgreSQL Row Level Security, workflow triggers, review history, and audit logging.
 
 **Technology:** React 19, TypeScript, Vite, Tailwind CSS v4, Supabase, PWA tooling.
 
-**Development note:** The README's stated implementation phases may lag behind ongoing feature work. Treat this portfolio entry as a high-level description, not a complete feature inventory. Do not use the application to store patient-identifiable information or medical records.
+**Pending PR #14:** Role-based editing of other staff members' draft/revision materials and restore of archived materials to `revision_required`, followed by a new review cycle. These changes are not part of `main` until merged.
+
+**Deployment dependency:** The admin workspace calls a Supabase Edge Function named `manage-staff`; its source is not present in the repository tree reviewed. It must be maintained and deployed separately.
+
+Do not use the application to store patient-identifiable information or medical records.
 
 ---
 
